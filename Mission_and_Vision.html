@@ -1,0 +1,628 @@
+﻿<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <title>Mission and Vision – Hands of Care Foundation Uganda</title>
+    <!-- clean, refined format – same style as previous, all original content preserved -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        /* === GLOBAL RESET – same refined style as previous === */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', Helvetica, Arial, sans-serif;
+            font-size: 16px;
+            line-height: 1.7;
+            color: #212121;
+            background: #ffffff;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+            line-height: 1.3;
+            color: #1e293b;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* buttons – pill style */
+        .btn {
+            display: inline-block;
+            padding: 0.7rem 2.2rem;
+            border-radius: 40px;
+            font-weight: 500;
+            font-size: 1rem;
+            border: 2px solid transparent;
+            transition: 0.2s;
+            text-decoration: none;
+            text-align: center;
+        }
+
+        .btn--primary {
+            background-color: #046bd2;
+            color: white;
+        }
+        .btn--primary:hover {
+            background-color: #045cb4;
+        }
+
+        .btn--accent {
+            background-color: #FC7753;
+            color: white;
+        }
+        .btn--accent:hover {
+            background-color: #e85e3a;
+        }
+
+        /* orange highlight – exact as original */
+        .highlight-orange {
+            color: #f19143;
+        }
+        /* black highlight – for core values */
+        .highlight-black {
+            color: #000000;
+        }
+        /* red highlight – for challenge */
+        .highlight-red {
+            color: #e63946;
+        }
+
+        /* === HEADER (same as refined version) === */
+        .site-header {
+            background: white;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+            padding: 0.8rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .header-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+
+        .logo img {
+            max-height: 80px;
+            width: auto;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .nav-menu {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 1.8rem;
+            font-weight: 500;
+        }
+
+        .nav-links a {
+            color: #1e293b;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        .nav-links a:hover,
+        .nav-links .current-page a {
+            color: #046bd2;
+        }
+
+        .donate-btn {
+            background: #046bd2;
+            color: white;
+            padding: 0.5rem 2rem;
+            border-radius: 40px;
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-block;
+            transition: 0.2s;
+        }
+        .donate-btn:hover {
+            background: #045cb4;
+            transform: scale(1.02);
+        }
+
+        .mobile-nav-toggle {
+            display: none;
+            font-size: 1.8rem;
+            background: none;
+            border: none;
+            cursor: pointer;
+            color: #1e293b;
+            padding: 0.5rem;
+            z-index: 101;
+            margin-left: auto;
+        }
+
+        /* Mobile menu styling */
+        .nav-menu.mobile-open {
+            position: fixed;
+            top: 70px;
+            left: 0;
+            right: 0;
+            background: white;
+            flex-direction: column;
+            padding: 1.5rem;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+            z-index: 100;
+        }
+
+        .nav-menu.mobile-open .nav-links {
+            flex-direction: column;
+            gap: 0;
+            width: 100%;
+        }
+
+        .nav-menu.mobile-open .nav-links li {
+            border-bottom: 1px solid #f1f4f8;
+        }
+
+        .nav-menu.mobile-open .nav-links li:last-child {
+            border-bottom: none;
+        }
+
+        .nav-menu.mobile-open .nav-links a {
+            display: block;
+            padding: 1rem 0;
+        }
+
+        .nav-menu.mobile-open .donate-btn {
+            width: 100%;
+            text-align: center;
+            margin-top: 1rem;
+            padding: 0.85rem 2rem;
+        }
+
+        /* === PAGE HEADER BANNER === */
+        .page-header-image {
+            width: 100%;
+            height: auto;
+            display: block;
+            max-height: 400px;
+            object-fit: cover;
+        }
+
+        /* section spacing */
+        .section-padding {
+            padding: 5rem 0;
+        }
+
+        .bg-soft {
+            background: #F0F5FA;
+        }
+
+        /* two column layout */
+        .two-col {
+            display: flex;
+            align-items: center;
+            gap: 4rem;
+            flex-wrap: wrap;
+        }
+
+        .col-text {
+            flex: 1.2;
+        }
+
+        .col-img {
+            flex: 0.9;
+        }
+
+        .col-img img {
+            width: 100%;
+            border-radius: 20px;
+            box-shadow: 0 15px 30px -8px rgba(0,0,0,0.1);
+            object-fit: cover;
+        }
+
+        .section-title {
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            color: #1e293b;
+        }
+
+        .divider {
+            width: 80px;
+            height: 4px;
+            background: #f19143;
+            margin: 1.5rem 0 2rem;
+            border-radius: 4px;
+        }
+
+        /* core values & challenge cards */
+        .value-card {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 24px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.02);
+            border: 1px solid #f0f0f0;
+        }
+
+        .value-card h2 {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .value-list {
+            list-style: none;
+        }
+
+        .value-list li {
+            padding-left: 1.8rem;
+            position: relative;
+            margin-bottom: 1rem;
+        }
+
+        .value-list li::before {
+            content: "•";
+            color: #046bd2;
+            font-weight: bold;
+            font-size: 1.5rem;
+            position: absolute;
+            left: 0;
+            top: -6px;
+        }
+
+        /* donate callout */
+        .donate-callout {
+            background: #046bd2;
+            color: white;
+            padding: 3rem;
+            border-radius: 32px;
+            text-align: center;
+        }
+
+        .donate-callout h2 {
+            color: white;
+            font-size: 2rem;
+        }
+
+        .donate-callout .highlight-orange {
+            color: #FFB347;
+        }
+
+        /* === FOOTER – same as previous, all original info === */
+        .footer-main {
+            background: #0a1c2f;
+            color: white;
+            padding: 4rem 0 2rem;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1.5fr;
+            gap: 2.5rem;
+            color: rgba(255,255,255,0.9);
+        }
+
+        .footer-logo-small {
+            max-width: 100px;
+            border-radius: 50%;
+            margin-bottom: 1rem;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 1.2rem;
+            margin-top: 1.5rem;
+        }
+
+        .social-icons a {
+            display: inline-block;
+            background: rgba(255,255,255,0.1);
+            padding: 8px;
+            border-radius: 50%;
+            line-height: 1;
+        }
+
+        .social-icons img {
+            width: 24px;
+            height: 24px;
+            filter: brightness(0) invert(1);
+        }
+
+        .footer-bottom {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-top: 2.5rem;
+            margin-top: 2.5rem;
+            border-top: 1px solid rgba(255,255,255,0.2);
+            color: rgba(255,255,255,0.8);
+            font-size: 0.9rem;
+        }
+
+        .footer-bottom a {
+            color: #ffd966;
+            text-decoration: none;
+        }
+
+        .quick-links {
+            list-style: none;
+        }
+        .quick-links li {
+            margin-bottom: 0.8rem;
+        }
+        .quick-links a {
+            color: rgba(255,255,255,0.8);
+            text-decoration: none;
+        }
+        .quick-links a:hover {
+            color: white;
+            text-decoration: underline;
+        }
+
+        .icon-box {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            margin-top: 1rem;
+        }
+        .icon-box svg {
+            width: 24px;
+            height: 24px;
+            fill: #f19143;
+        }
+
+        /* responsiveness */
+        @media screen and (max-width: 1024px) {
+            .footer-grid { grid-template-columns: 1fr 1fr; }
+        }
+
+        @media screen and (max-width: 768px) {
+            .container {
+                width: 95%;
+            }
+            
+            .site-header {
+                padding: 0.5rem 0;
+            }
+            
+            .logo img {
+                max-height: 60px;
+            }
+            
+            .nav-links { 
+                display: none !important; 
+            }
+            
+            .nav-menu.mobile-open .nav-links {
+                display: flex !important;
+            }
+            
+            .donate-btn {
+                display: none;
+            }
+            
+            .nav-menu.mobile-open .donate-btn {
+                display: block;
+            }
+            
+            .mobile-nav-toggle { 
+                display: block; 
+            }
+            
+            .two-col { flex-direction: column; }
+            .col-img { order: 1; }
+            .col-text { order: 2; }
+            .footer-grid { grid-template-columns: 1fr; }
+            .footer-bottom { flex-direction: column; text-align: center; gap: 0.6rem; }
+        }
+
+        @media screen and (max-width: 480px) {
+            /* Add small device optimizations */
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+    </style>
+</head>
+<body>
+    <!-- === HEADER (current page: Mission and Vision) === -->
+    <header class="site-header">
+        <div class="container header-row">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="logo.png" alt="Hands of Care Foundation Uganda" width="80" height="80">
+                </a>
+            </div>
+            <button class="mobile-nav-toggle" aria-label="Menu">☰</button>
+            <nav class="nav-menu">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="Our Founders.html">Our Founders</a></li>
+                    <li class="current-page"><a href="Mission_and_Vision.html">Mission & Vision</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+                <a href="donate.html" class="btn donate-btn">Donate</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- === HERO BANNER – exact original image === -->
+        <div style="line-height: 0;">
+            <img class="page-header-image" src="https://handsforcarefoundation.com/wp-content/uploads/2024/12/973eb78e-2c6e-4b76-ad6c-03c83c5f7f5f.jpeg" alt="Hands of Care Foundation Uganda mission banner">
+        </div>
+
+        <!-- === MISSION STATEMENT SECTION (with orange span) === -->
+        <section class="section-padding">
+            <div class="container two-col">
+                <div class="col-text">
+                    <h1 class="section-title">Mission <span class="highlight-orange">Statement</span></h1>
+                    <div class="divider"></div>
+                    <div style="font-size: 1.1rem;">
+                        <p style="margin-bottom: 1.5rem;">Hands of Care Foundation Uganda is dedicated to fostering a compassionate and inclusive society by empowering the vulnerable and disadvantaged. We strive to create a world where every individual, regardless of their physical or mental abilities, has the opportunity to reach their full potential. Through comprehensive healthcare, education, and rehabilitation programs, we aim to uplift the lives of those in need, particularly children with disabilities and marginalized communities.</p>
+                        <p><strong>Vision Statement:</strong></p>
+                    </div>
+                </div>
+                <div class="col-img">
+                    <img src="" alt="Mission image - community care">
+                </div>
+            </div>
+        </section>
+
+        <!-- === VISION STATEMENT SECTION (with orange span) === -->
+        <section class="section-padding bg-soft">
+            <div class="container two-col">
+                <div class="col-img">
+                    <img src="" alt="Vision image - inclusive future">
+                </div>
+                <div class="col-text">
+                    <h1 class="section-title">Vision <span class="highlight-orange">Statement</span></h1>
+                    <div class="divider"></div>
+                    <p style="font-size: 1.1rem;">We envision a future where every child, regardless of their background or challenges, has access to quality healthcare, education, and opportunities for growth. Our vision is to build a society that embraces diversity, promotes inclusivity, and provides a safety net for those who are most vulnerable. We aspire to be a beacon of hope, empowering individuals to overcome adversity and lead fulfilling lives.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- === CORE VALUES – "Core Values" with black span exactly as original === -->
+        <section style="padding: 4rem 0;">
+            <div class="container">
+                <div class="value-card" style="background: #F9FAFB; border: none;">
+                    <h2 style="font-size: 2.2rem; text-align: center;">Core <span class="highlight-black">Values</span></h2>
+                    <div style="width: 100px; height: 4px; background: #f19143; margin: 1rem auto 2rem;"></div>
+                    <p style="text-align: center; max-width: 800px; margin: 0 auto 2rem; font-size: 1.1rem;">The advent of technology has undeniably propelled humanity forward, creating better opportunities across the board. Yet, this progress hasn’t been evenly distributed. Basic necessities like quality healthcare, education, and employable skills remain out of reach for a vast section of our society. This disparity fuels a cycle of poverty and marginalization, hindering individual and societal growth.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- === THE CHALLENGE – with red span and full list of core values (exact original) === -->
+        <section style="padding: 2rem 0 5rem; background: #F0F5FA;">
+            <div class="container">
+                <div class="value-card">
+                    <h2 style="font-size: 2rem; margin-bottom: 0.5rem;">The Challenge: <span class="highlight-red">A World of Unequal Opportunities</span></h2>
+                    <div style="width: 80px; height: 4px; background: #f19143; margin: 1.5rem 0 2rem;"></div>
+                    <ul class="value-list" style="margin-bottom: 2.5rem;">
+                        <li><strong>Compassion:</strong> We approach our work with empathy and understanding, recognizing the unique needs and challenges of each individual.</li>
+                        <li><strong>Inclusivity:</strong> We believe in the inherent worth of every person and strive to create a world where everyone feels valued and respected.</li>
+                        <li><strong>Empowerment:</strong> We empower individuals to take control of their lives by providing them with the tools and resources they need to succeed.</li>
+                        <li><strong>Sustainability:</strong> We are committed to implementing sustainable practices that ensure the long-term impact of our initiatives.</li>
+                        <li><strong>Transparency:</strong> We maintain transparency in our operations and financial practices, fostering trust and accountability.</li>
+                    </ul>
+                    <div style="text-align: center; margin-top: 1rem;">
+                        <img src="" alt="Challenge and values" style="border-radius: 20px; max-width: 100%;">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- === DONATE NOW / STAY CONNECTED – exact original text and colors === -->
+        <section style="padding: 5rem 0;">
+            <div class="container">
+                <div style="background: #046bd2; border-radius: 32px; padding: 3.5rem 2rem; text-align: center; color: white;">
+                    <a href="donate.html" class="btn btn--accent" style="margin-bottom: 1.5rem; font-size: 1.2rem; padding: 0.9rem 3.5rem;">Donate Now</a>
+                    <h2 style="color: white; font-size: 2rem; margin-bottom: 1rem;">Please help them with a generous hand <span style="color: #f08962;">a generous hand</span></h2>
+                    <p style="font-size: 1.1rem; max-width: 600px; margin: 0 auto; color: rgba(255,255,255,0.95);">Stay Connected<br>Visit our website regularly for updates on our programs, success stories, and volunteer opportunities. Follow us on social media for news and inspiring content.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- === FOOTER – all original info: address, phone, email, copyright, credits === -->
+    <footer class="footer-main">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Column 1: Logo + address + contact + social -->
+                <div>
+                    <img class="footer-logo-small" src="logo.png" alt="Hands of Care Foundation Uganda">
+                    <div style="margin-top: 1rem; font-style: normal;">
+                        <strong>Address:</strong><br>
+                        13, N.I.T. Complex, Awade Babu Square, Lashkaribag, Nagpur - 440017
+                    </div>
+                    <div class="icon-box">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path d="M497.39 361.8l-112-48a24 24 0 0 0-28 6.9l-49.6 60.6A370.66 370.66 0 0 1 130.6 204.11l60.6-49.6a23.94 23.94 0 0 0 6.9-28l-48-112A24.16 24.16 0 0 0 122.6.61l-104 24A24 24 0 0 0 0 48c0 256.5 207.9 464 464 464a24 24 0 0 0 23.4-18.6l24-104a24.29 24.29 0 0 0-14.01-27.6z"/></svg>
+                        <span>7875135790</span>
+                    </div>
+                    <div class="icon-box">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path d="M502.3 190.8c3.9-3.1 9.7-.2 9.7 4.7V400c0 26.5-21.5 48-48 48H48c-26.5 0-48-21.5-48-48V195.6c0-5 5.7-7.8 9.7-4.7 22.4 17.4 52.1 39.5 154.1 113.6 21.1 15.4 56.7 47.8 92.2 47.6 35.7.3 72-32.8 92.3-47.6 102-74.1 131.6-96.3 154-113.7zM256 320c23.2.4 56.6-29.2 73.4-41.4 132.7-96.3 142.8-104.7 173.4-128.7 5.8-4.5 9.2-11.5 9.2-18.9v-19c0-26.5-21.5-48-48-48H48C21.5 64 0 85.5 0 112v19c0 7.4 3.4 14.3 9.2 18.9 30.6 23.9 40.7 32.4 173.4 128.7 16.8 12.2 50.2 41.8 73.4 41.4z"/></svg>
+                        <span>handsforcarefoundation@gmail.com</span>
+                    </div>
+                    <div class="social-icons">
+                        <a href="#"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 512'%3E%3Cpath d='M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z'/%3E%3C/svg%3E" alt="Facebook"></a>
+                        <a href="#"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cpath d='M459.37 151.716c.325 4.548.325 9.097.325 13.645 0 138.72-105.583 298.558-298.558 298.558-59.452 0-114.68-17.219-161.137-47.106 8.447.974 16.568 1.299 25.34 1.299 49.055 0 94.213-16.568 130.274-44.832-46.132-.975-84.792-31.188-98.112-72.772 6.498.974 12.995 1.624 19.818 1.624 9.421 0 18.843-1.3 27.614-3.573-48.081-9.747-84.143-51.98-84.143-102.985v-1.299c13.969 7.797 30.214 12.67 47.431 13.319-28.264-18.843-46.781-51.005-46.781-87.391 0-19.492 5.197-37.36 14.294-52.954 51.655 63.675 129.3 105.258 216.365 109.807-1.624-7.797-2.599-15.918-2.599-24.04 0-57.828 46.782-104.934 104.934-104.934 30.213 0 57.502 12.67 76.67 33.137 23.715-4.548 46.456-13.32 66.599-25.34-7.798 24.366-24.366 44.833-46.132 57.827 21.117-2.273 41.584-8.122 60.426-16.243-14.292 20.791-32.161 39.308-52.628 54.253z'/%3E%3C/svg%3E" alt="Twitter"></a>
+                        <a href="#"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 576 512'%3E%3Cpath d='M549.655 124.083c-6.281-23.65-24.787-42.276-48.284-48.597C458.781 64 288 64 288 64S117.22 64 74.629 75.486c-23.497 6.322-42.003 24.947-48.284 48.597-11.412 42.867-11.412 132.305-11.412 132.305s0 89.438 11.412 132.305c6.281 23.65 24.787 41.5 48.284 47.821C117.22 448 288 448 288 448s170.78 0 213.371-11.486c23.497-6.321 42.003-24.171 48.284-47.821 11.412-42.867 11.412-132.305 11.412-132.305s0-89.438-11.412-132.305zm-317.51 213.508V175.185l142.739 81.205-142.739 81.201z'/%3E%3C/svg%3E" alt="YouTube"></a>
+                    </div>
+                </div>
+                <!-- Column 2: Quick Links (Home, About Us, Gallery, Contact) -->
+                <div>
+                    <h4 style="color: white; margin-bottom: 1.5rem; font-size: 1.3rem;">Quick Links</h4>
+                    <ul class="quick-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <!-- Column 3: Our Work (Mission, Donate, Founders) -->
+                <div>
+                    <h4 style="color: white; margin-bottom: 1.5rem; font-size: 1.3rem;">Our Work</h4>
+                    <ul class="quick-links">
+                        <li><a href="Mission_and_Vision.html">Mission and Vision</a></li>
+                        <li><a href="donate.html">Donate</a></li>
+                        <li><a href="Our Founders.html">Our Founders</a></li>
+                    </ul>
+                </div>
+                <!-- Column 4: Get Involved + address -->
+                <div>
+                    <h4 style="color: white; margin-bottom: 1.5rem; font-size: 1.3rem;">Get Involved</h4>
+                    <a href="donate.html" class="btn btn--accent" style="margin-bottom: 1.5rem; display: inline-block;">Donate Now</a>
+                    <p style="color: rgba(255,255,255,0.8); margin-top: 1rem;"><strong>Registered Office:</strong><br>13, N.I.T. Complex, Awade Babu Square, Lashkaribag, Nagpur - 440017</p>
+                </div>
+            </div>
+            <!-- footer bottom – copyright and designer credit exactly as original -->
+            <div class="footer-bottom">
+                <div>Copyright © 2025 Hands of Care Foundation Uganda. All rights reserved.</div>
+                <div>Designed By ❤️<a href="https://grecotechgraphix.com">GrecoTech&Graphix</a></div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        (function() {
+            const toggle = document.querySelector('.mobile-nav-toggle');
+            const navMenu = document.querySelector('.nav-menu');
+            if (toggle && navMenu) {
+                toggle.addEventListener('click', function() {
+                    navMenu.classList.toggle('mobile-open');
+                });
+            }
+            
+            // Close mobile menu when a link is clicked
+            const navLinks = document.querySelectorAll('.nav-links a');
+            navLinks.forEach(link => {
+                link.addEventListener('click', function() {
+                    if (navMenu) {
+                        navMenu.classList.remove('mobile-open');
+                    }
+                });
+            });
+        })();
+    </script>
+    <!-- all original information, images, text, and color spans (orange, black, red, #f08962) preserved -->
+</body>
+</html>
